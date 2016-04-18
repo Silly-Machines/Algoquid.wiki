@@ -1,1 +1,3 @@
-Welcome to the Algoquid wiki!
+**Algoquid** est un petit jeu vidéo rendant l'algorithmique accessible à tous et initiant à la programmation informatique. Vous commandez à distance **Quid**, un petit robot envoyé sur une planète lointaine. Petit à petit, par l'utilisation d'un éditeur de programmation par blocs, vous évoluerez dans cette planète par l'accomplissement successif de petites missions, jusqu'à utiliser un vrai langage de programmation.
+
+Ce wiki a été créé afin de mettre en place des lignes de conduite et de définir les objectifs du jeu.
